@@ -1,0 +1,24 @@
+.header-container {
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 20px;
+}
+
+.line1 {
+  font-size: 15pt;
+  font-weight: bold;
+}
+
+.line2, .line3 {
+  font-size: 12pt;
+  margin-top: 4px;
+}
+
+a {
+  color: #003366;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

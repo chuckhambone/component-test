@@ -1,0 +1,121 @@
+/* You can add global styles to this file, and also import other style files */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.main-page {
+  align-items: left; /*Centers items on the cross axis */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  position: absolute;  /*or absolute, fixed, relative*/ 
+  left: 0;
+  top: .01%; /* Adjust top as needed */
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  background-image: url('../public/images/banner-images/banner-image-1.jpg'); /* put image in src/assets/ */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*.resume-container {
+    max-width: 900px;
+    background-image: url('../public/images/banner-images/banner-image-1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+}
+
+ .app-wrapper {
+  min-height: 100vh;
+  background-image: url('../public/images/banner-images/banner-image-1.jpg'); /* put image in src/assets/ 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+.center-container {
+  background: rgba(255, 255, 255, 0.85); /* translucent overlay */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.left-container {
+  background: rgba(255, 255, 255, 0.85); /* translucent overlay */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+.right-container {
+  background: rgba(255, 255, 255, 0.85); /* translucent overlay */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: right;
+}
+
+.test-container {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.85); /* translucent overlay */
+  top:  0; /* Positions at the top */
+  left: 5%; /* Moves the left edge to the horizontal center */
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+.main-header-container {
+  position: absolute;
+  top: 0; /* Positions at the top */
+  left: 25%; /* Moves the left edge to the horizontal center */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.flex-container {
+  display: flex;
+  flex-direction: column;
+/*  justify-content: space-between;  Distributes components along the main axis */
+  align-items: left; /* Centers items on the cross axis */
+  left: 0;
+  top: 1; /* Adjust top as needed */
+  position: fixed; /* or absolute, fixed, relative*/ 
+  min-height: 100vh;
+  background-color: lightblue;
+
+}
+
+.my-container {
+  position: fixed; /* or absolute */
+  left: 0;
+  top: 0; /* Adjust top as needed */
+  height: 100vh; /* Or a specific height */
+  width: 200px; /* Or a specific width */
+  background-color: lightblue;
+}
